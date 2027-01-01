@@ -1,4 +1,4 @@
-# Project-1
+# MY GIT 
 My first Git repository.
 <br>
 Author- Pramith
